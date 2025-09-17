@@ -1,0 +1,13 @@
+{
+  "all": {
+    "entrypointsDir": "app/frontend/entrypoints",
+    "watchAdditionalPaths": [],
+    "skipCompatibilityCheck": true
+  },
+  "development": {
+    "host": "localhost",
+    "port": 3036,
+    "https": false
+  }
+}
+
